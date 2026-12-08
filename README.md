@@ -10,13 +10,10 @@ Pandas
 Power BI
 Power Query
 DAX
-Dashboard Pages
-Executive Overview
-Executive Overview.png
-Movie Insights
-Movie Insights.png
-Country & Genre Analysis
-Country Genres & Analysis.png
+Dashboard Preview
+
+Executive Overview<img width="1597" height="2268" alt="image" src="https://github.com/user-attachments/assets/00ccba13-92f2-498b-b08d-cb7ca7bffdfa" />
+
 Key Features
 Data Cleaning using Python
 Interactive Dashboard Design
